@@ -1,4 +1,4 @@
 팀명: 어서와 한국은 처음이지
-GitHub URL: [실제 저장소 생성 후 입력]
-실행 URL: [GitHub Pages 배포 후 입력]
-현재 상태: 로컬 실행 코드 제공 / 실제 API 원본 수집 및 배포 미완료
+GitHub URL: https://github.com/h-ch321/seoul-travel-project
+실행 URL: https://h-ch321.github.io/seoul-travel-project/
+현재 상태: GitHub 소스 코드 업로드 완료 / 실제 도로 API 연동 및 여행 경로 최적화 기능 정상 작동
