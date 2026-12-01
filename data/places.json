@@ -1,0 +1,233 @@
+[
+  {
+    "id": 0,
+    "name": "종로 1 (교보생명빌딩)",
+    "category": "출발",
+    "dwell": 0,
+    "fee": 0,
+    "lat": 37.5708,
+    "lon": 126.9778,
+    "note": "광화문 교보생명빌딩",
+    "defaultWeight": 0
+  },
+  {
+    "id": 1,
+    "name": "경복궁",
+    "category": "역사",
+    "dwell": 90,
+    "fee": 3000,
+    "lat": 37.5759,
+    "lon": 126.9768,
+    "note": "일반 전각",
+    "defaultWeight": 10
+  },
+  {
+    "id": 2,
+    "name": "창덕궁",
+    "category": "역사",
+    "dwell": 90,
+    "fee": 3000,
+    "lat": 37.577,
+    "lon": 126.9895,
+    "note": "전각만, 후원 제외",
+    "defaultWeight": 9
+  },
+  {
+    "id": 3,
+    "name": "덕수궁",
+    "category": "역사",
+    "dwell": 60,
+    "fee": 1000,
+    "lat": 37.5658,
+    "lon": 126.9752,
+    "note": "일반 관람",
+    "defaultWeight": 8
+  },
+  {
+    "id": 4,
+    "name": "북촌한옥마을",
+    "category": "전통",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.581,
+    "lon": 126.9849,
+    "note": "공개 거리, 주민 보호구역 시간 준수",
+    "defaultWeight": 9
+  },
+  {
+    "id": 5,
+    "name": "인사동",
+    "category": "전통",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.574,
+    "lon": 126.9856,
+    "note": "공개 거리",
+    "defaultWeight": 8
+  },
+  {
+    "id": 6,
+    "name": "광화문광장",
+    "category": "역사",
+    "dwell": 30,
+    "fee": 0,
+    "lat": 37.5722,
+    "lon": 126.9768,
+    "note": "광장",
+    "defaultWeight": 7
+  },
+  {
+    "id": 7,
+    "name": "청계천",
+    "category": "자연",
+    "dwell": 40,
+    "fee": 0,
+    "lat": 37.5691,
+    "lon": 126.9787,
+    "note": "청계광장 시작점",
+    "defaultWeight": 8
+  },
+  {
+    "id": 8,
+    "name": "명동",
+    "category": "쇼핑",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5609,
+    "lon": 126.9861,
+    "note": "거리",
+    "defaultWeight": 8
+  },
+  {
+    "id": 9,
+    "name": "남산서울타워",
+    "category": "전망",
+    "dwell": 90,
+    "fee": 15000,
+    "lat": 37.5567,
+    "lon": 126.9843,
+    "note": "케이블카 하부 승강장 승하차, 왕복 포함, 유료 전망대 제외",
+    "defaultWeight": 10
+  },
+  {
+    "id": 10,
+    "name": "동대문디자인플라자",
+    "category": "문화",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5665,
+    "lon": 127.009,
+    "note": "외부·무료 공간",
+    "defaultWeight": 9
+  },
+  {
+    "id": 11,
+    "name": "코엑스",
+    "category": "쇼핑",
+    "dwell": 90,
+    "fee": 0,
+    "lat": 37.5118,
+    "lon": 127.0592,
+    "note": "몰·별마당, 유료 시설 제외",
+    "defaultWeight": 10
+  },
+  {
+    "id": 12,
+    "name": "봉은사",
+    "category": "전통",
+    "dwell": 40,
+    "fee": 0,
+    "lat": 37.5158,
+    "lon": 127.0572,
+    "note": "일반 방문",
+    "defaultWeight": 8
+  },
+  {
+    "id": 13,
+    "name": "롯데월드타워",
+    "category": "전망",
+    "dwell": 90,
+    "fee": 33000,
+    "lat": 37.5133,
+    "lon": 127.1042,
+    "note": "서울스카이 성인 일반권",
+    "defaultWeight": 10
+  },
+  {
+    "id": 14,
+    "name": "석촌호수",
+    "category": "자연",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5096,
+    "lon": 127.1047,
+    "note": "공개 산책로",
+    "defaultWeight": 8
+  },
+  {
+    "id": 15,
+    "name": "뚝섬한강공원",
+    "category": "한강",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5294,
+    "lon": 127.0699,
+    "note": "공원 접근 지점",
+    "defaultWeight": 9
+  },
+  {
+    "id": 16,
+    "name": "여의도한강공원",
+    "category": "한강",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5287,
+    "lon": 126.9322,
+    "note": "공원 접근 지점",
+    "defaultWeight": 9
+  },
+  {
+    "id": 17,
+    "name": "반포한강공원",
+    "category": "한강",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5102,
+    "lon": 126.9958,
+    "note": "공원 접근 지점",
+    "defaultWeight": 9
+  },
+  {
+    "id": 18,
+    "name": "서울숲",
+    "category": "자연",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5444,
+    "lon": 127.043,
+    "note": "공원",
+    "defaultWeight": 9
+  },
+  {
+    "id": 19,
+    "name": "홍대거리",
+    "category": "문화",
+    "dwell": 60,
+    "fee": 0,
+    "lat": 37.5561,
+    "lon": 126.9237,
+    "note": "공개 거리",
+    "defaultWeight": 9
+  },
+  {
+    "id": 20,
+    "name": "국립중앙박물관",
+    "category": "역사",
+    "dwell": 120,
+    "fee": 0,
+    "lat": 37.5235,
+    "lon": 126.9802,
+    "note": "상설전시만",
+    "defaultWeight": 10
+  }
+]
